@@ -1,0 +1,4 @@
+{
+ "datos": "{\"producto\": \"dragon-tiger\", \"version\": \"1.0.0\", \"url\": \"https://github.com/julianfijiblockchain-byte/card-counter-updates/releases/download/dragon-tiger-v1.0.0/dragon-tiger-1.0.0.bin\", \"sha256\": \"872f3841e62b8b3693861947e808fcc8f7744769a0c358bbb26cea61c1e36f5d\", \"tam\": 151724, \"notas\": \"First version with automatic updates\"}",
+ "firma": "3a6b1203b9aabbec95aa4c3b92e5257122e3e2317eebaa5b92264fa82ed93ca76354ae6c0a1bfedbe01967375e2743a2cea79bc1040b85f76e01b34bb137680c"
+}
