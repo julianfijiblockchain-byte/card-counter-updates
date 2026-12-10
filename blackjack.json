@@ -1,0 +1,4 @@
+{
+ "datos": "{\"producto\": \"blackjack\", \"version\": \"1.0.0\", \"url\": \"https://github.com/julianfijiblockchain-byte/card-counter-updates/releases/download/blackjack-v1.0.0/blackjack-1.0.0.bin\", \"sha256\": \"c23a2ce0187c83fb129c2ccf7f287aa89cb2afb3e9b23ba3881f9240c1c83d63\", \"tam\": 138077, \"notas\": \"First version with automatic updates\"}",
+ "firma": "0c483b80b2da7a299fdc3bff5a27e8456eb890486769d552147198a9ba8f4b41754ddf463affad1a362a4d0d6df9b0523de449e92948cf2384e368039cd1880c"
+}
